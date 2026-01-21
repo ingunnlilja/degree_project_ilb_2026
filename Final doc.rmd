@@ -30,7 +30,7 @@ bibliography: ../background/references.bib
 csl: https://www.zotero.org/styles/apa
 nocite: "@*"
 link-citations: true
-linestretch: 1.3
+linestretch: 1.15
 header-includes:
   - \usepackage{graphicx}
   - \usepackage{fancyhdr}
@@ -111,9 +111,9 @@ kable_func <- function(x, caption_name) {
 }
 ```
 
+# Preface {-}
 
-\newpage
-# Acknowledgements {-}
+## Acknowledgements {- .unlisted}
 
 First and foremost I thank my supervisors Johannes Heiny, Pär Karlsson and Marie Linder for all their guidance and support. 
 My friend Heiðrún Dís for help with coding and running the large simulations, and my friend Elísabet for thoughtful feedback and endless encouragement throughout this project. 
@@ -122,10 +122,17 @@ Lastly I want to thank Ting-Yuan for always being there for me.
 
 \bigskip
 
-# Use of AI Tools {-}
+## Use of AI Tools {- .unlisted}
 
 AI tools were used for spelling and grammar checks, debugging in R/LaTeX and visualization. 
 
+\bigskip
+
+## Code availability {- .unlisted}
+
+The simulation loops and main functions created for this work are available at https://github.com/ingunnlilja/degree_project_ilb_2026. The repository also contains the R markdown file used to create this document and all code for plots and summarized results. 
+
+Code is written in R and ran on R version 4.1.1.
 
 \newpage
 # Introduction {#sec:introduction}
@@ -1799,6 +1806,7 @@ knitr::include_graphics("../plots/cox_and_counting_process_all_scenarios_mc.png"
 
 The Figure \@ref(fig:montevarious) shows a Monte Carlo simulation of the marginalm discrete-time hazard ratio for various combinations of treatment and confounding effects, as described in Section \@ref(sec:hazard-ratio-over-time-various-treatment-confounding-effects). The 95% quantile intervals are shown as shaded areas around the estimated Monte Carlo  mean hazard ratios. These are based on 100 simulated studies for each scenario and the Monte Carlo confidence intervals are calculated over the 100 studies, the intervals became very tight so they almost dissapear. 
 
+\newpage
 ## Good and Bad Covariate Combinations
 
 Combinations 25 and 59 from Section \@ref(sec:covariate-combinations-simulation).
