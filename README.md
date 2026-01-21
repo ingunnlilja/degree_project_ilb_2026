@@ -17,7 +17,7 @@ Finally, a visual comparison is drawn based on an estimated treatment effect der
 
 Only the final thesis rmd and pdf files are here and not the history or specific plots or tables used in the thesis.
 
-## The scripts are organized as follows:
+## The scripts are roughly organized as follows:
 
 Just simulate.r and loop_without_plots_04_06_25.r are to simulate a study and are identical in the simulation process. The latter runs the iterations for multiple covariate combinations which is used for simulation 2. Both return simulated datasets with $M$ iterations.
 
