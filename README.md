@@ -13,7 +13,7 @@ We apply the comparison to the Cox regression model, a discrete-time inverse pro
 
 Finally, a visual comparison is drawn based on an estimated treatment effect derived from the chosen model parameters, regardless of the approach. Results show that each approach outperforms the other in its own setup for estimating a conditional or a marginal treatment effect.
 
-# Structur of the repository
+# Structure of the repository
 
 Only the final thesis rmd and pdf files are here and not the history or specific plots or tables used in the thesis.
 
