@@ -1,3 +1,5 @@
+# Plots and functions are defined here for use in other scripts and sourced accordingly
+
 library(broom)
 library(demography)
 library(doParallel)

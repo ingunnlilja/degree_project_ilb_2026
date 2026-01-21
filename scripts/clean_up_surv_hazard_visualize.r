@@ -3,6 +3,8 @@
 #    setwd("/Users/ingunnliljabergsdottir/Meistari/degree_project")
 # }
 
+# This script created the ibuprofen example and the counting process visualization
+
 library(broom)
 library(gtsummary)
 

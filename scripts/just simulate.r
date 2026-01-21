@@ -2,11 +2,14 @@
 # It uses parallel processing to speed up the simulation and includes various parameters for the simulation setup.
 # The script also includes error handling for cases where the probability of treatment exceeds a certain threshold.
 # It generates survival times, applies censoring, and calculates hazard ratios for different groups.
+# just simulate.r creates study data that is then analuyzed in other scripts
+# The truth is also calculated here for comparison as a counting process result of the simulation
 
 # Source the parameters for the simulation
 if (getwd() != "/Users/ingunnliljabergsdottir/Meistari/degree_project") {
     setwd("/Users/ingunnliljabergsdottir/Meistari/degree_project")
 }
+
 
 start_time <- Sys.time()
 source("scripts/get_params.r")

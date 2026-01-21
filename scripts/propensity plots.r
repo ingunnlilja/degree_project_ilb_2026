@@ -5,6 +5,8 @@ library(geepack)
 library(furrr)
 library(lubridate)
 
+# Primary script that runs the main simulation for the thesis.
+
 if (getwd() != "/Users/ingunnliljabergsdottir/Meistari/degree_project") {
     setwd("/Users/ingunnliljabergsdottir/Meistari/degree_project")
 }

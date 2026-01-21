@@ -3,6 +3,8 @@
 # The script also includes error handling for cases where the probability of treatment exceeds a certain threshold.
 # It generates survival times, applies censoring, and calculates hazard ratios for different groups.
 
+# This script runs the functions for iteration overall possible covariate combinations and testing the cox model and msm mode on them
+
 # Source the parameters for the simulation
 if (getwd() != "/Users/ingunnliljabergsdottir/Meistari/degree_project") {
     setwd("/Users/ingunnliljabergsdottir/Meistari/degree_project")

@@ -3,6 +3,8 @@
 #    setwd("/Users/ingunnliljabergsdottir/Meistari/degree_project")
 # }
 
+# Primarily visualization of the covariate combinations that were created in loop_without_plots
+# This is the script that summarizes simulation 2 for covariate combinations in the thesis
 
 # start_time <- Sys.time()
 # source("scripts/just simulate.r")

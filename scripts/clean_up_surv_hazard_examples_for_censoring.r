@@ -3,6 +3,9 @@
 #    setwd("/Users/ingunnliljabergsdottir/Meistari/degree_project")
 # }
 
+# This script is a replicate of clean_up_surv_hazard_visualize.r but uses the censored data not uncensored
+# Primary results used in the thesis are from clean_up_surv_hazard_visualize.r
+
 library(broom)
 library(gtsummary)
 library(vctrs)

@@ -5,6 +5,10 @@ library(geepack)
 library(furrr)
 library(lubridate)
 
+# This script has the gfornula function but it is also included in propensity.r and was used from there
+
+
+
 if (getwd() != "/Users/ingunnliljabergsdottir/Meistari/degree_project") {
     setwd("/Users/ingunnliljabergsdottir/Meistari/degree_project")
 }

@@ -1,4 +1,6 @@
-# ## monte carlo for hazard ratio plot for ibuprofen use for appendix and saved data for 100 iterations
+# ## monte carlo for hazard ratio plot for ibuprofen use for appendix and saved data for 100 iterations.
+## The large simulation of monte carlo for different set ups of studies.
+
 month_choice <- 1
 
 marginal_frame_all %>%
@@ -112,9 +114,10 @@ truth_per_year_clean_marginal_summary %>%
     # geom_ribbon(aes(ymin = lower_ci, ymax = upper_ci), alpha = 0.25) +
     # Wald bars (MC uncertainty of the mean)
     geom_errorbar(aes(ymin = lower_wald, ymax = upper_wald), width = 0.5) +
-    geom_ribbon(aes(ymin = lower_ci, ymax = upper_ci),  alpha = 0.5,
+    geom_ribbon(aes(ymin = lower_ci, ymax = upper_ci),
+        alpha = 0.5,
         fill = "lightgrey"
-   ) +
+    ) +
     geom_line(linewidth = 0.9) +
     # geom_point() +
     ## behind line for study one that is the referance study
@@ -122,8 +125,8 @@ truth_per_year_clean_marginal_summary %>%
     geom_hline(yintercept = lambda_0 / lambda_1, linetype = "dashed", color = "red") +
     scale_y_continuous(breaks = seq(0.25, 1.75, 0.1), limits = c(0.25, 1.75)) +
     labs(
-       # title = "True marginal hazard ratio over time (Counting process)",
-       # subtitle = "95% Monte Carlo CI (bars = Wald for mean; ribbon = percentile across trials)",
+        # title = "True marginal hazard ratio over time (Counting process)",
+        # subtitle = "95% Monte Carlo CI (bars = Wald for mean; ribbon = percentile across trials)",
         x = "Time (Days)",
         y = "Hazard Ratio"
     ) +
